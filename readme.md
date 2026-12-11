@@ -1,11 +1,23 @@
-MUSIC PLAYLIST 
+# HTML Validator
 
-Files:
-- playlist.py: song model and singly, doubly, and circular linked playlist implementations
-- demo.py: runnable demonstration
-- test.py: assertion-based tests
-- Playlis Report.pdf: 3-page report with diagrams, complexity analysis, comparison, and test outcomes
+A command-line HTML validator developed using Python.
 
-Run:
-    python test.py
-    python demo.py
+## Features
+- Reads HTML files from a file path.
+- Checks opening and closing tags.
+- Uses a stack to check tag nesting.
+- Checks HTML document structure.
+- Validates attributes and comments.
+- Reports errors with line numbers.
+
+## How to Run
+
+Make sure Python is installed.
+
+Run this command in PowerShell:
+
+'python html_validator2.py index.html'
+
+## Project Files
+- 'html_validator2.py' - Main Python program.
+- 'index.html' - Sample HTML file.
